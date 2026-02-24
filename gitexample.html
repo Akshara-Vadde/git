@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Akshara</h1>
+    <h2>ToDoList</h2>
+    <input type="text" id="t1">
+    <button onclick="addtodos()">ADD</button>
+<ul id="d1"></ul>
+</body>
+<script>
+    var toarr=[]
+function addtodos(){
+   var c=document.getElementById("t1").value
+   toarr.push(c)
+   gen()
+   document.getElementById("ntd").value=""
+}
+function gen(){
+    document.getElementById("d1").innerHTML=""
+    toarr.forEach(function(t){
+        var ntd=document.createElement("li")
+        ntd.innerText=t;
+        document.getElementById("d1").appendChild(ntd)
+    })
+}
+</script>
+</html>
